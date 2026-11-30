@@ -1,4 +1,6 @@
-﻿namespace AdventOfCode.Console;
+﻿using AdventOfCode2026;
+
+namespace AdventOfCode.Console;
 
 using System;
 using System.Collections.Generic;
@@ -33,7 +35,8 @@ class Program
         {2022, new Year2022PuzzleFactory()},
         {2023, new Year2023PuzzleFactory()},
         {2024, new Year2024PuzzleFactory()},
-        {2025, new Year2025PuzzleFactory()}
+        {2025, new Year2025PuzzleFactory()},
+        {2026, new Year2026PuzzleFactory()}
     };
 
     public static async Task Main(string[] args)
