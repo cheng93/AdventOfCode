@@ -1,0 +1,54 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solutions/" />
+  <Folder Name="/Solutions/2015/">
+    <Project Path="Solutions/2015/AdventOfCode2015.Tests/AdventOfCode2015.Tests.csproj" />
+    <Project Path="Solutions/2015/AdventOfCode2015/AdventOfCode2015.csproj" />
+  </Folder>
+  <Folder Name="/Solutions/2016/">
+    <Project Path="Solutions/2016/AdventOfCode2016.Tests/AdventOfCode2016.Tests.csproj" />
+    <Project Path="Solutions/2016/AdventOfCode2016/AdventOfCode2016.csproj" />
+  </Folder>
+  <Folder Name="/Solutions/2017/">
+    <Project Path="Solutions/2017/AdventOfCode2017.Tests/AdventOfCode2017.Tests.csproj" />
+    <Project Path="Solutions/2017/AdventOfCode2017/AdventOfCode2017.csproj" />
+  </Folder>
+  <Folder Name="/Solutions/2018/">
+    <Project Path="Solutions/2018/AdventOfCode2018.Tests/AdventOfCode2018.Tests.csproj" />
+    <Project Path="Solutions/2018/AdventOfCode2018/AdventOfCode2018.csproj" />
+  </Folder>
+  <Folder Name="/Solutions/2019/">
+    <Project Path="Solutions/2019/AdventOfCode2019.Tests/AdventOfCode2019.Tests.csproj" />
+    <Project Path="Solutions/2019/AdventOfCode2019/AdventOfCode2019.csproj" />
+  </Folder>
+  <Folder Name="/Solutions/2020/">
+    <Project Path="Solutions/2020/AdventOfCode2020.Tests/AdventOfCode2020.Tests.csproj" />
+    <Project Path="Solutions/2020/AdventOfCode2020/AdventOfCode2020.csproj" />
+  </Folder>
+  <Folder Name="/Solutions/2021/">
+    <Project Path="Solutions/2021/AdventOfCode2021.Tests/AdventOfCode2021.Tests.csproj" />
+    <Project Path="Solutions/2021/AdventOfCode2021/AdventOfCode2021.csproj" />
+  </Folder>
+  <Folder Name="/Solutions/2022/">
+    <Project Path="Solutions/2022/AdventOfCode2022.Tests/AdventOfCode2022.Tests.csproj" />
+    <Project Path="Solutions/2022/AdventOfCode2022/AdventOfCode2022.csproj" />
+  </Folder>
+  <Folder Name="/Solutions/2023/">
+    <Project Path="Solutions/2023/AdventOfCode2023.Tests/AdventOfCode2023.Tests.csproj" />
+    <Project Path="Solutions/2023/AdventOfCode2023/AdventOfCode2023.csproj" />
+  </Folder>
+  <Folder Name="/Solutions/2024/">
+    <Project Path="Solutions/2024/AdventOfCode2024.Tests/AdventOfCode2024.Tests.csproj" />
+    <Project Path="Solutions/2024/AdventOfCode2024/AdventOfCode2024.csproj" />
+  </Folder>
+  <Folder Name="/Solutions/2025/">
+    <Project Path="Solutions/2025/AdventOfCode2025.Tests/AdventOfCode2025.Tests.csproj" />
+    <Project Path="Solutions/2025/AdventOfCode2025/AdventOfCode2025.csproj" />
+  </Folder>
+  <Project Path="AdventOfCode.Abstractions/AdventOfCode.Abstractions.csproj" />
+  <Project Path="AdventOfCode.Console/AdventOfCode.Console.csproj" />
+</Solution>
