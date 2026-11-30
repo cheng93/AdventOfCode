@@ -346,3 +346,5 @@ ASALocalRun/
 
 *.ncrunchSolution
 *.vscode
+
+.DS_Store
