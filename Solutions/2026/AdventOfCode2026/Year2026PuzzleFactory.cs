@@ -6,6 +6,7 @@ using AdventOfCode2026.Day05;
 using AdventOfCode2026.Day06;
 using AdventOfCode2026.Day08;
 using AdventOfCode2026.Day09;
+using AdventOfCode2026.Day10;
 
 namespace AdventOfCode2026;
 
@@ -22,6 +23,7 @@ public class Year2026PuzzleFactory : IPuzzleFactory
             6 => new Day06Puzzle(),
             8 => new Day08Puzzle(),
             9 => new Day09Puzzle(),
+            10 => new Day10Puzzle(),
             _ => throw new ArgumentException(nameof(day))
         };
 }
